@@ -1,0 +1,26 @@
+{
+  "file_count": 19,
+  "files": {
+    "LICENSE-CODE": "6718b03a1a1a34428794d53529e75c7010da27ad31a571204b579878933e07ca",
+    "README.md": "f0a224894be63c1123764569909373126b09ff1806526112f1ff06d38241cc43",
+    "data/analysis.json": "d267103ad36f66e36d4ac9b9b39db0d6975ba2b99d5825b48969aa370093b7ed",
+    "data/audit_report.json": "1b6b8cc79fb69981f947a160c312ca3d19b54fe540d9a347b69a4b6018b4536b",
+    "data/certificate_summary.json": "7cd37bd8efb149b4dc5996469872db9de9ac1a9fcaf1cdd0bc4344dcc2c23fd8",
+    "data/leaf_tree.json": "668a80b16a95e7581d42c24bd1d9b469ffdc88b1368c33c4d86fc4804d7bf3f2",
+    "figures/pc851_bounds_summary.png": "da4d0e907bf8975f100f8ef44d3e45a71ecb1db4bfac9c6475fccc5f88e58e1a",
+    "log.md": "4c61560150a934263259c873a5f8cd7fb14de896f727163a838e2ce7550b887f",
+    "proof.md": "e2f0f826308ab0f3859c6fcbe8a555346cec308cad68589b6dd2d34b196c8720",
+    "scripts/analyze_physics.py": "b697ac088d7a21d1bbe697960fe1ad4f80445d47d0aa9f1bdfd9af5e60ba01ef",
+    "scripts/audit_literature.py": "f1f3493b16ee29f97718a4e9df1ef511a3d76c5c11ea4d4a63e8066d9d3442c5",
+    "scripts/certificate.py": "82c8b09ae8c34bb89236a0ab2dddc52a420d78e4d86899c6af96a1f247979079",
+    "scripts/check_manifest.py": "8483eae1c816f3491ee1ce464f10524b92966f914138a66c6ac2f1be3c784f55",
+    "scripts/make_figures.py": "7123537217bace9ebeb5d5e95949644689673608218a91ca3e34329eae976a44",
+    "scripts/search_tree.cpp": "38062075f00a5727edc0932eea5e07a1aa189df7e6da34e3adc7b864b8d7e4a5",
+    "scripts/tamper_tests.py": "ee12a69ec24d3b64abd523c87cd95ab272f801136b62ceadb091031e8fe476e2",
+    "scripts/verify_cpp.cpp": "b18ab7229a278d2b8d161bb38366381e5b876660299cb3cf5c2e4a7e939b490d",
+    "trace/events.jsonl": "a155282d0c3efb102d7e340d1bf5a6092a0c2bb9caed62c95ab74fe4bf5df806",
+    "verify.sh": "e18193f17c74aa053eb384f978e5d0f18ebafb953d4d88b55b0ee75f4d3970ca"
+  },
+  "instance": "P1-19",
+  "problem": "PC-851"
+}

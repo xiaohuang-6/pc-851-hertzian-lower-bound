@@ -1,0 +1,256 @@
+{
+  "checked_by_calculation": [
+    {
+      "abs_diff": 0.7344,
+      "claim": "Printed 19-gene vector x_opt has total chain length 7.78 cm (77.8 mm, excluding striker)",
+      "computed": 77.0656,
+      "flagged": true,
+      "id": "AUD-01",
+      "note": "Printed 3-decimal genes sum to 77.0656 mm, 0.7344 mm (0.94%) below the stated 77.8 mm constraint.",
+      "rel_diff": 0.0094395887,
+      "reported": 77.8,
+      "source": "Fraternali, Porter & Daraio (2010), Mech. Adv. Mater. Struct. 17(1):1-19, Sec. 3.2 (p. 8 / PDF p. 9)",
+      "tol": 0.05,
+      "unit": "mm"
+    },
+    {
+      "abs_diff": 0.0423345409,
+      "claim": "20-sphere 10% tapered chain (r_i = 5 * 0.9^i mm, i=1..19) has length 77.8 mm",
+      "computed": 77.8423345409,
+      "flagged": false,
+      "id": "AUD-02",
+      "note": "Exact sum is 77.8423 mm (0.0423 mm above 77.8 mm, consistent with 3 significant digits).",
+      "rel_diff": 0.0005441458,
+      "reported": 77.8,
+      "source": "Fraternali, Porter & Daraio (2010), Sec. 3.2 (p. 7 / PDF p. 8, Fig. 8)",
+      "tol": 0.1,
+      "unit": "mm"
+    },
+    {
+      "abs_diff": 0.0004258588,
+      "claim": "r_L * 0.9^19 approximately equals r_S = 0.675 mm",
+      "computed": 0.6754258588,
+      "flagged": false,
+      "id": "AUD-03",
+      "note": "Exact 5 * 0.9^19 = 0.675426 mm (matches 0.675 mm to 0.06%).",
+      "rel_diff": 0.000630902,
+      "reported": 0.675,
+      "source": "Fraternali, Porter & Daraio (2010), Sec. 3.2 (p. 7 / PDF p. 8)",
+      "tol": 0.001,
+      "unit": "mm"
+    },
+    {
+      "abs_diff": 0.0142857143,
+      "claim": "Size-optimized peak (0.42 kN) is about 1.8x smaller than tapered chain (0.75 kN)",
+      "computed": 1.7857142857,
+      "flagged": false,
+      "id": "AUD-04",
+      "note": "0.75 / 0.42 = 1.7857 (agrees with 'about 1.8' within 0.8%).",
+      "rel_diff": 0.0079365079,
+      "reported": 1.8,
+      "source": "Fraternali, Porter & Daraio (2010), Sec. 3.2 (p. 8 / PDF p. 9, Figs. 8-9)",
+      "tol": 0.05,
+      "unit": "ratio"
+    },
+    {
+      "abs_diff": 0.1,
+      "claim": "Preprint length constraint (7.88 cm) equals journal length constraint (7.78 cm)",
+      "computed": 7.88,
+      "flagged": true,
+      "id": "AUD-05",
+      "note": "Discrepancy of 0.10 cm (1.0 mm, 1.29%): arXiv preprint gives 7.88 cm while journal gives 7.78 cm; P1-19 intentionally adopts sum(r_i) <= 7.88.",
+      "rel_diff": 0.0128534704,
+      "reported": 7.78,
+      "source": "arXiv:0802.1451 (p. 6) vs journal 10.1080/15376490802710779 (p. 8)",
+      "tol": 0.01,
+      "unit": "cm"
+    },
+    {
+      "abs_diff": 0.0,
+      "claim": "F_ref^5 = [2 (5/8)^(3/5)]^5 = 125/16",
+      "computed": 7.8125,
+      "flagged": false,
+      "id": "AUD-06",
+      "note": "Exact rational identity yields 125/16.",
+      "rel_diff": 0.0,
+      "reported": 7.8125,
+      "source": "PC-851 statement & prior lower bounds (#315, #6073, #12364)",
+      "tol": 1e-12,
+      "unit": "dimensionless"
+    },
+    {
+      "abs_diff": 2.1206e-06,
+      "claim": "0.01886 / F_ref exceeds 1/80 = 0.0125",
+      "computed": 0.0125021206,
+      "flagged": false,
+      "id": "AUD-07",
+      "note": "Exact rational check: (80 * 1886)^5 vs (125/16)*10^25; margin +0.00000215.",
+      "rel_diff": 0.0001696443,
+      "reported": 0.0125,
+      "source": "DTitovAI PC-851 #315 (2026-12-07)",
+      "tol": 1e-05,
+      "unit": "dimensionless"
+    },
+    {
+      "abs_diff": 1.3575e-05,
+      "claim": "0.02642 / F_ref exceeds 0.0175",
+      "computed": 0.017513575,
+      "flagged": false,
+      "id": "AUD-08",
+      "note": "Exact value 0.017513575 (exceeds 0.0175 by 1.36e-5).",
+      "rel_diff": 0.0007757159,
+      "reported": 0.0175,
+      "source": "fykuang02 PC-851 #6073 (2026-12-23)",
+      "tol": 0.0001,
+      "unit": "dimensionless"
+    },
+    {
+      "abs_diff": 9.425e-07,
+      "claim": "0.028 / F_ref exceeds 0.01856",
+      "computed": 0.0185609425,
+      "flagged": false,
+      "id": "AUD-09",
+      "note": "Exact value 0.0185609425; exceeds Kuang #6073 unrounded bound by 0.0010473675 (> 0.001).",
+      "rel_diff": 5.07811e-05,
+      "reported": 0.01856,
+      "source": "yuema137 PC-851 #12364 (2026-12-28)",
+      "tol": 1e-05,
+      "unit": "dimensionless"
+    },
+    {
+      "abs_diff": 0.0001996332,
+      "claim": "(pi^2/4 - 2)/3 <= 0.156",
+      "computed": 0.1558003668,
+      "flagged": false,
+      "id": "AUD-10",
+      "note": "Exact value 0.155800367 (< 0.156 by 1.996e-4; rational (355/113)^2/4-2 divided by 3 gives 0.155800506).",
+      "rel_diff": 0.0012797003,
+      "reported": 0.156,
+      "source": "Kuang #6073 & Yue Ma #12364 compact half-cosine variance bound",
+      "tol": 0.00025,
+      "unit": "dimensionless"
+    },
+    {
+      "abs_diff": 0.0,
+      "claim": "Lehn baseline sum(r_i) = 6.315843",
+      "computed": 6.315843,
+      "flagged": false,
+      "id": "AUD-11",
+      "note": "All 19 radii lie in [0.135, 1.0] and sum <= 7.88.",
+      "rel_diff": 0.0,
+      "reported": 6.315843,
+      "source": "xallace physics-commons-p1 example_submission.json",
+      "tol": 1e-09,
+      "unit": "r_0"
+    },
+    {
+      "abs_diff": 0.0,
+      "claim": "Mattioni #389 sum(r_i) = 6.331046",
+      "computed": 6.331046,
+      "flagged": false,
+      "id": "AUD-12",
+      "note": "All 19 radii lie in [0.135, 1.0] and sum <= 7.88.",
+      "rel_diff": 0.0,
+      "reported": 6.331046,
+      "source": "ing-mattioni PC-851 #389 (2026-12-09)",
+      "tol": 1e-09,
+      "unit": "r_0"
+    },
+    {
+      "abs_diff": 0.0,
+      "claim": "Maximum total mass M (including striker) = 7.0471005",
+      "computed": 7.0471005,
+      "flagged": false,
+      "id": "AUD-13",
+      "note": "Exact greedy maximum M = 7.0471005000 (< 7.048); exact radius sum = 6 + 0.26 + 12*0.135 = 7.880.",
+      "rel_diff": 0.0,
+      "reported": 7.0471005,
+      "source": "DTitovAI #315, Kuang #6073, Yue Ma #12364",
+      "tol": 1e-06,
+      "unit": "m_0"
+    }
+  ],
+  "counts": {
+    "checked_by_calculation": 13,
+    "flagged": 2,
+    "manual_reading_only": 14
+  },
+  "flagged_ids": [
+    "AUD-01",
+    "AUD-05"
+  ],
+  "instance": "P1-19",
+  "manual_reading_only": [
+    {
+      "id": "MAN-01",
+      "note": "DOI verified via Crossref and PDF page 1: 10.1080/15376490802710779, Mech. Adv. Mater. Struct. 17(1), 1-19; online pub date Dec 29 2009 / Jan 11 2010.",
+      "source": "Fraternali, Porter & Daraio (2010), p. 1 / PDF p. 1"
+    },
+    {
+      "id": "MAN-02",
+      "note": "Visually inspected PNG: tapered chain Fout = 0.75 kN at v(1)_t=0 = 7.20 m/s, Fin = 1.4 kN.",
+      "source": "Fraternali, Porter & Daraio (2010), p. 7 / PDF p. 8 (Fig. 8)"
+    },
+    {
+      "id": "MAN-03",
+      "note": "Visually inspected PNG: printed x_opt vector and Fout = 0.42 kN at v(1)_t=0 = 10.00 m/s after ~590 BGA generations.",
+      "source": "Fraternali, Porter & Daraio (2010), p. 8 / PDF p. 9 (Fig. 9)"
+    },
+    {
+      "id": "MAN-04",
+      "note": "Visually inspected PNG: states 7.78 cm for tapered chain (0.75 kN) and 7.88 cm for size optimization (0.42 kN).",
+      "source": "arXiv:0802.1451, p. 6 (Fig. 3.8)"
+    },
+    {
+      "id": "MAN-05",
+      "note": "Open PDF downloaded and metadata checked via Crossref (bilevel inverse design for wave tailoring in nonlinear granular materials).",
+      "source": "MacNider et al. (2025), Nature Communications, doi:10.1038/s41467-025-58630-8"
+    },
+    {
+      "id": "MAN-06",
+      "note": "Metadata verified via Crossref (decorated, tapered, and highly nonlinear granular chain); full PDF not fetched (publisher page).",
+      "source": "Doney & Sen (2006), Phys. Rev. Lett. 97, 155502"
+    },
+    {
+      "id": "MAN-07",
+      "note": "Metadata verified via Crossref; PC-000851 record notes ordered heavy/light subchains with fixed length.",
+      "source": "Zhou et al. (2023), Nonlinear Dyn. 111, 14713-14730, doi:10.1007/s11071-023-08658-6"
+    },
+    {
+      "id": "MAN-08",
+      "note": "Metadata verified via Crossref (pulse mitigation in ordered granular structures).",
+      "source": "Espinosa et al. (2024), Nonlinear Dyn. 112, 15671-15699, doi:10.1007/s11071-024-09853-9"
+    },
+    {
+      "id": "MAN-09",
+      "note": "10.1007/s00161-014-0389-y (2014), 10.1007/s11071-024-09383-4 (2024), 10.1007/s10035-025-01601-z (2025), 10.1016/j.cnsns.2025.109505 (2026).",
+      "source": "Additional queue DOIs verified via Crossref"
+    },
+    {
+      "id": "MAN-10",
+      "note": "Read full proof.md and verify.py: center-of-mass + impulse + early-energy proof giving J* > 1/80 = 0.0125.",
+      "source": "OpenRSI PC-851 #315 (DTitovAI, 2026-12-07)"
+    },
+    {
+      "id": "MAN-11",
+      "note": "Read full README.md: feasible 19-bead design with benchmark J = 0.06618641 (5.3% below 0.069905).",
+      "source": "OpenRSI PC-851 #389 (ing-mattioni, 2026-12-09)"
+    },
+    {
+      "id": "MAN-12",
+      "note": "Read full issue #392: feasible 19-bead design with benchmark J = 0.06968030.",
+      "source": "OpenRSI PC-851 #392 (misterjac, 2026-12-09)"
+    },
+    {
+      "id": "MAN-13",
+      "note": "Read full README.md, check.py, and PCR-6073.json: compact half-cosine determinant tests (adapted from #654 PC-90021) giving J* > 0.0175; PCR-6073 flagged 3 steps as unchecked (step comparison, determinant identity, greedy mass bound).",
+      "source": "OpenRSI PC-851 #6073 (fykuang02, 2026-12-23) & PCR-6073.json"
+    },
+    {
+      "id": "MAN-14",
+      "note": "Read full proof.md and certificate.py: supplies the 3 unchecked proofs from PCR-6073, adds joint prefix/adjacent-large geometry and 2-class WZ propagation (dropping light beads), yielding J* > 0.01856 (K = 0.028, 61 mass cells, worst margin 0.12588 at [6.52, 6.56]).",
+      "source": "OpenRSI PC-851 #12364 (yuema137, 2026-12-28)"
+    }
+  ],
+  "problem": "PC-851"
+}
